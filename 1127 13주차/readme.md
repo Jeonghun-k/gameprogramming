@@ -100,4 +100,3 @@ public class QueryChanController : MonoBehaviour
 
 > 자주 저장(`Ctrl+S`)하고 백업해 두기!
 
-**참고:** unity.com · docs.unity3d.com/kr · 『(초보자를 위한) 유니티 5 입문』(한빛미디어)

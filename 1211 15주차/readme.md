@@ -1,3 +1,5 @@
+# [게임 크기가 커서 Releases에 올린 주소](https://github.com/Jeonghun-k/gameprogramming/releases/tag/winery-v44)
+
 # 나의 작은 와이너리
 
 경성대학교 게임프로그래밍 기말 과제 (2026-12-11 발표)

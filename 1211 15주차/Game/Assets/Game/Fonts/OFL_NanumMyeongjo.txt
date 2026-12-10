@@ -1,0 +1,5 @@
+나눔명조 (Nanum Myeongjo) ExtraBold
+Copyright (c) 2010, NAVER Corporation (https://www.navercorp.com/)
+SIL Open Font License, Version 1.1 로 배포되는 무료 글꼴입니다.
+https://openfontlicense.org
+게임 라벨 이름 글자에 사용합니다. macOS에 들어 있는 NanumMyeongjo.ttc에서 ExtraBold만 꺼내 저장했습니다.

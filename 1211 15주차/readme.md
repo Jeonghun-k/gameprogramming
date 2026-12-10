@@ -11,7 +11,7 @@
 | 파일 | 내용 |
 |---|---|
 | `Build/Winery_v0_Original.zip` | 원본 게임 (v0, 버튼 4개) |
-| 완성본 게임 (v44) | 용량(105MB)이 깃허브 파일 제한(100MB)을 넘어 **Releases**에 올림 → 링크 추가 예정 |
+| 완성본 게임 (v44) | 용량(105MB)이 깃허브 파일 제한(100MB)을 넘어 [Releases](https://github.com/Jeonghun-k/gameprogramming/releases/tag/winery-v44)에 올림 (macOS·Windows) |
 
 1. zip을 풀고 `.app`을 더블클릭합니다.
 2. "확인되지 않은 개발자" 경고가 뜨면 **우클릭 → 열기**를 누릅니다.
